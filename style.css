@@ -1,0 +1,234 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    padding: 10px;
+    color: #222;
+
+    
+}
+.logo img{
+    margin-top: 5px;
+    margin-left: 20px;
+    border-radius: 30px;
+    display: flex;
+    width: auto;
+    height: 200px;
+}
+
+.Hero{
+  background: r;
+  color: rgb(220, 196, 196);
+  text-align: center;
+  padding: 60px 20px 40px 20px;
+  border-radius: 30px 20px;
+}
+.Hero h1{
+  font-size: 50px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+
+
+
+
+.Hero p{
+  font-size: 1.2em;
+}
+
+.About{
+  background: floralwhite;
+  padding: 40px 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+
+.About ,h3{
+  color: #88f38e;
+}
+
+.About p{
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.donate{
+  background: ivory;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 30 0;
+
+}
+.About button{
+  display: inline;
+  background-color: #3531a7;
+  color: whitesmoke;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0, 0);
+  text-align: center;
+  margin: 30px;
+}
+
+
+ .pics{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-self: center;
+    gap: 25px;
+ }
+ .pic{
+    text-align: center;
+    font-size: 5px;
+ }
+ .pic img{
+    width: 400px;
+    height: 300px;
+ }
+ .gifts{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-self: center;
+    gap: 25px;
+ }
+ .us img{
+    width: 400px;
+    height: auto;
+ }
+ .About{
+    color: #1d1b1b;
+ }
+ nav {
+    text-align: right;
+   
+ }
+ .Hero h1{
+   color: blueviolet;
+ }
+
+
+ .About h2,h3{
+   color: blueviolet;
+ }
+ nav{
+    text-align: right;
+ }
+ 
+
+
+
+
+ /*contact */
+ .Contact-info input,textarea{
+   width: 100%; 
+   margin: 40px;
+   padding: 24px 32px;
+   border-radius: 50px;
+   box-shadow: 0 2px 8px rgb(0, 0, 0,0,1);
+   margin-bottom: 12px;
+   border: 1px solid #ccc;
+   
+ }
+ .fill input{
+  color: rgb(108, 208, 208);
+ }
+
+
+ header{
+  background-color: #4cAF50;
+  color: whitesmoke;
+  padding: 20px;
+  text-align: center;
+ }
+
+
+ .details{
+
+  max-width: 50%;
+  margin: 20px auto;
+  border-radius: 10px;
+
+ }
+
+
+ .Contact-details{
+   display: block;
+   margin-top: 0;
+   color: #1d1b1b;
+ }
+
+
+ input[type="radio"]{
+   margin-right: 6px;
+ }
+ .Contact-info button{
+   width: 90%;
+   background-color: #689eb9;
+   border-radius: 100px;
+   font-size: 20px;
+   cursor: pointer;
+   color: white;
+   text-align: center;
+   
+ }
+ .About label{
+   display: block;
+   margin-top: 40px;
+   margin-bottom: 30px;
+   color: #d7a9a9;
+ }
+ .About button :hover{
+   background-color: #84b0dc;
+   
+ }
+  .h2{
+   text-align: center;
+ }
+ body{
+   font-family: Arial, sans-serif;
+   background-color: #90ebbd;
+   padding: 0;
+   margin: 0;
+ }
+
+
+ form button{
+   margin-top: 10px;
+ }
+ .Social Media{
+  background-color: #333;
+  color: white;
+  padding: 30px 0;
+  margin-top: 40px;
+ }
+ .media h2{
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #f9c74f;
+}
+.media{
+  color: white;
+  font-size: 25px;
+  margin: 0 10px;
+  text-align: center;
+}
+footer{
+  text-align: center;
+}
+/*About*/
+.About h1{
+  color: blueviolet;
+}
+
+ 
+
+ 
+
+ 
+ 
+
